@@ -2,7 +2,7 @@
 CREATE DATABASE IF NOT EXISTS superstore_db;
 USE superstore_db;
 
--- '''Customers Tabl
+-- '''Customers Table
 CREATE TABLE customers (
     customer_id VARCHAR(30) PRIMARY KEY,
     customer_name VARCHAR(255),
